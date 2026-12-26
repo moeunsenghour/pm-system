@@ -1,14 +1,16 @@
-\## 2026-12-26 - A-1
+﻿# AI Log - Moeun Senghour
 
-\- Goal: users, login, roles, projects
+## 2026-12-26 - 1. Plan database
+- Prompt: /plan migrations, models, enums and factories
+- Agent did: wrote an implementation plan and asked questions
+- I fixed: status only draft/active, no created_by, no member role column
 
-\- Prompt: plan the database first, then build login, policy and project pages
+## 2026-12-26 - 2. Build database
+- Prompt: approved the plan with my changes
+- Agent did: enums, migrations, models, factories, profile resolver, tests
+- Checked: tests passed
 
-\- Agent did: enums, migrations, models, policy, views, seeder, tests
-
-\- I changed: status only draft/active, no created\_by, no member role column, Product Owner sees all
-
-\- Result: 60 tests passed
-
-
-
+## 2026-12-26 - 3. Login and projects
+- Prompt: build login, policy, project pages, seeder and tests
+- Agent did: controllers, views, policy, seeder
+- Checked: 60 tests passed, tried the app in the browser
